@@ -1,0 +1,7 @@
+model,target,prediction_margin,margin_metric,margin_multiplier
+Ridge,alms,4124.8949829365465,RMSE,1.0
+Ridge,registers,773.5381282009275,RMSE,1.0
+Ridge,memory_bits,4207.269086329159,RMSE,1.0
+Gradient Boosting,alms,1236.6265452761052,RMSE,1.0
+Gradient Boosting,registers,172.02132511445524,RMSE,1.0
+Gradient Boosting,memory_bits,389.45962703660337,RMSE,1.0

@@ -1,0 +1,13 @@
+model,target,best_cv_R2,best_params
+Linear Regression,alms,,default/no grid
+Linear Regression,registers,,default/no grid
+Linear Regression,memory_bits,,default/no grid
+Ridge,alms,0.9672766157092619,{'model__alpha': 0.01}
+Ridge,registers,0.9978330511284202,{'model__alpha': 0.01}
+Ridge,memory_bits,0.9921874011812026,{'model__alpha': 1.0}
+Random Forest,alms,0.9975937137521935,"{'max_depth': None, 'min_samples_leaf': 1, 'min_samples_split': 2, 'n_estimators': 200}"
+Random Forest,registers,0.9996786091723763,"{'max_depth': 20, 'min_samples_leaf': 1, 'min_samples_split': 2, 'n_estimators': 200}"
+Random Forest,memory_bits,0.999866570703541,"{'max_depth': None, 'min_samples_leaf': 1, 'min_samples_split': 2, 'n_estimators': 200}"
+Gradient Boosting,alms,0.9987217092534821,"{'learning_rate': 0.1, 'max_depth': 5, 'min_samples_leaf': 2, 'n_estimators': 300, 'subsample': 0.8}"
+Gradient Boosting,registers,0.9999348386228494,"{'learning_rate': 0.1, 'max_depth': 5, 'min_samples_leaf': 4, 'n_estimators': 300, 'subsample': 0.8}"
+Gradient Boosting,memory_bits,0.9999209557188232,"{'learning_rate': 0.1, 'max_depth': 5, 'min_samples_leaf': 2, 'n_estimators': 300, 'subsample': 0.8}"

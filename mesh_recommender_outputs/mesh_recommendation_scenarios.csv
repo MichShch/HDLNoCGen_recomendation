@@ -1,0 +1,7 @@
+scenario,requested_core_count,mode,strategy,recommendation_count,best_core_count,best_topology,best_candidate_source,best_prediction_model,best_min_margin_%,rejected_count_sample
+Лимиты выше всех максимумов датасета,16,exact_core_count,balanced,5,16,4x4,observed_config,Gradient Boosting,72.68387672392193,0
+Жесткий лимит по ALM,16,exact_core_count,balanced,5,16,4x4,observed_config,Gradient Boosting,4.728054510521446,5
+Жесткий лимит по memory_bits,16,lower_core_fallback,balanced,5,15,3x5,generated_topology,Ridge,14.306305983602584,5
+"Запрошено число ядер, которого нет в данных",14,lower_core_fallback,balanced,5,12,4x3,observed_config,Gradient Boosting,79.617604626629,0
+Новая топология 36 ядер,36,exact_core_count,balanced,5,36,6x6,generated_topology,Ridge,37.06106263383491,0
+Слишком много ядер при малой плате,36,lower_core_fallback,balanced,5,9,3x3,observed_config,Gradient Boosting,0.3599823139863472,5
